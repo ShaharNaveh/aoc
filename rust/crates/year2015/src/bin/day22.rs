@@ -7,8 +7,6 @@ use std::{
 
 use util::{Day, aoc_main};
 
-struct Day22;
-
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Hash)]
 struct Damage(NonZeroUsize);
 
@@ -415,6 +413,8 @@ impl Game {
         panic!("Could not defeat the boss")
     }
 }
+
+struct Day22;
 
 impl Day for Day22 {
     type Parsed = Boss;
