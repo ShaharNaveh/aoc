@@ -48,6 +48,13 @@ impl<T: Num> Vec2<T> {
 
     #[inline]
     #[must_use]
+    pub fn with_x(mut self, x: T) -> Self {
+        self.x = x;
+        self
+    }
+
+    #[inline]
+    #[must_use]
     pub fn with_y(mut self, y: T) -> Self {
         self.y = y;
         self
