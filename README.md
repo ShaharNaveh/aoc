@@ -313,7 +313,7 @@ Solutions to [Advent of Code](https://adventofcode.com) puzzles.
 
 ## 2015
 
-12/25 days solved.
+25/25 days solved.
 
 | Day | Python | Rust |
 |---:|:---:|:---:|
@@ -329,16 +329,16 @@ Solutions to [Advent of Code](https://adventofcode.com) puzzles.
 | [10](https://adventofcode.com/2015/day/10) |  | [✓](rust/crates/year2015/src/bin/day10.rs) |
 | [11](https://adventofcode.com/2015/day/11) |  | [✓](rust/crates/year2015/src/bin/day11.rs) |
 | [12](https://adventofcode.com/2015/day/12) | [✓](python/year2015/day12.py) |  |
-| [13](https://adventofcode.com/2015/day/13) |  |  |
-| [14](https://adventofcode.com/2015/day/14) |  |  |
-| [15](https://adventofcode.com/2015/day/15) |  |  |
-| [16](https://adventofcode.com/2015/day/16) |  |  |
-| [17](https://adventofcode.com/2015/day/17) |  |  |
-| [18](https://adventofcode.com/2015/day/18) |  |  |
-| [19](https://adventofcode.com/2015/day/19) |  |  |
-| [20](https://adventofcode.com/2015/day/20) |  |  |
-| [21](https://adventofcode.com/2015/day/21) |  |  |
-| [22](https://adventofcode.com/2015/day/22) |  |  |
-| [23](https://adventofcode.com/2015/day/23) |  |  |
-| [24](https://adventofcode.com/2015/day/24) |  |  |
-| [25](https://adventofcode.com/2015/day/25) |  |  |
+| [13](https://adventofcode.com/2015/day/13) |  | [✓](rust/crates/year2015/src/bin/day13.rs) |
+| [14](https://adventofcode.com/2015/day/14) |  | [✓](rust/crates/year2015/src/bin/day14.rs) |
+| [15](https://adventofcode.com/2015/day/15) |  | [✓](rust/crates/year2015/src/bin/day15.rs) |
+| [16](https://adventofcode.com/2015/day/16) |  | [✓](rust/crates/year2015/src/bin/day16.rs) |
+| [17](https://adventofcode.com/2015/day/17) |  | [✓](rust/crates/year2015/src/bin/day17.rs) |
+| [18](https://adventofcode.com/2015/day/18) |  | [✓](rust/crates/year2015/src/bin/day18.rs) |
+| [19](https://adventofcode.com/2015/day/19) |  | [✓](rust/crates/year2015/src/bin/day19.rs) |
+| [20](https://adventofcode.com/2015/day/20) |  | [✓](rust/crates/year2015/src/bin/day20.rs) |
+| [21](https://adventofcode.com/2015/day/21) |  | [✓](rust/crates/year2015/src/bin/day21.rs) |
+| [22](https://adventofcode.com/2015/day/22) |  | [✓](rust/crates/year2015/src/bin/day22.rs) |
+| [23](https://adventofcode.com/2015/day/23) |  | [✓](rust/crates/year2015/src/bin/day23.rs) |
+| [24](https://adventofcode.com/2015/day/24) |  | [✓](rust/crates/year2015/src/bin/day24.rs) |
+| [25](https://adventofcode.com/2015/day/25) |  | [✓](rust/crates/year2015/src/bin/day25.rs) |
