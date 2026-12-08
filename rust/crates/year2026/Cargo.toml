@@ -1,0 +1,11 @@
+[package]
+name = "year2026"
+default-run = "day01"
+version = { workspace = true }
+edition = { workspace = true }
+
+[dependencies]
+util = { workspace = true }
+
+[lints]
+workspace = true
