@@ -6,12 +6,12 @@ Solutions to [Advent of Code](https://adventofcode.com) puzzles.
 
 ## 2026
 
-1/12 days solved.
+2/12 days solved.
 
 | Day | Python | Rust |
 |---:|:---:|:---:|
 | [1](https://adventofcode.com/2026/day/1) |  | [✓](rust/crates/year2026/src/bin/day01.rs) |
-| [2](https://adventofcode.com/2026/day/2) |  |  |
+| [2](https://adventofcode.com/2026/day/2) |  | [✓](rust/crates/year2026/src/bin/day02.rs) |
 | [3](https://adventofcode.com/2026/day/3) |  |  |
 | [4](https://adventofcode.com/2026/day/4) |  |  |
 | [5](https://adventofcode.com/2026/day/5) |  |  |
