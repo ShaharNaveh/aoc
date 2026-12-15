@@ -32,7 +32,7 @@ impl Deref for Trees {
 
 impl Trees {
     fn squares(&self) -> usize {
-        let max = self.last();
+        let max = self.iter().fold(IVec2::ZERO, |acc, &pos| acc.max(pos));
         self.iter()
             .map(|&pos| {
                 let furthest = max - pos;
@@ -48,8 +48,8 @@ impl Trees {
             .sum()
     }
 
-    fn last(&self) -> IVec2 {
-        self.iter().fold(IVec2::ZERO, |acc, &pos| acc.max(pos))
+    fn squares_rotated(&self) -> usize {
+        0
     }
 }
 
@@ -182,6 +182,13 @@ mod tests {
             ),
         ] {
             assert_eq!(Day03::part1(&Day03::parse(input)), expected, "{input}")
+        }
+    }
+
+    #[test]
+    fn part2() {
+        for (input, expected) in [("", 1)] {
+            assert_eq!(Day03::part2(&Day03::parse(input)), expected, "{input}")
         }
     }
 }
