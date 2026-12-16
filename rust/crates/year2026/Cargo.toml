@@ -1,6 +1,6 @@
 [package]
 name = "year2026"
-default-run = "day04"
+default-run = "day03"
 version = { workspace = true }
 edition = { workspace = true }
 

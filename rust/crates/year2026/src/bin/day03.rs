@@ -49,7 +49,19 @@ impl Trees {
     }
 
     fn squares_rotated(&self) -> usize {
-        0
+        self.iter()
+            .flat_map(move |&a| {
+                self.iter().filter(move |&&b| a != b).filter(move |&&b| {
+                    let dist = b - a;
+                    let offset = IVec2::new(-dist.y, dist.x);
+
+                    let c = a + offset;
+                    let d = b + offset;
+                    self.contains(&c) && self.contains(&d)
+                })
+            })
+            .count()
+            / 4
     }
 }
 
@@ -67,7 +79,7 @@ impl Day for Day03 {
     }
 
     fn part2(input: &Self::Parsed) -> usize {
-        0
+        input.squares_rotated()
     }
 }
 
@@ -177,7 +189,7 @@ mod tests {
 #####
 #####
 #####
-     ",
+",
                 30,
             ),
         ] {
@@ -187,7 +199,96 @@ mod tests {
 
     #[test]
     fn part2() {
-        for (input, expected) in [("", 1)] {
+        for (input, expected) in [
+            (
+                "
+#...#
+.....
+.....
+.....
+#...#
+",
+                1,
+            ),
+            (
+                "
+.#...
+....#
+.....
+#....
+...#.
+",
+                1,
+            ),
+            (
+                "
+..#..
+.....
+#...#
+.....
+..#..
+",
+                1,
+            ),
+            (
+                "
+....#..
+.......
+#......
+.......
+......#
+.......
+..#....
+",
+                1,
+            ),
+            (
+                "
+#..#..#
+.......
+.......
+#..#..#
+.......
+.......
+#..#..#
+",
+                6,
+            ),
+            (
+                "
+..#....
+....#..
+.#....#
+...#...
+#....#.
+..#....
+....#..
+",
+                6,
+            ),
+            (
+                "
+#.###
+.##.#
+##.##
+.#.#.
+.##.#
+",
+                5,
+            ),
+            (
+                "
+#######
+#######
+#######
+#######
+#######
+#######
+#######
+",
+                196,
+            ),
+        ] {
             assert_eq!(Day03::part2(&Day03::parse(input)), expected, "{input}")
         }
     }
