@@ -125,6 +125,15 @@ impl<T: Num> Vec2<T> {
             y: self.y * rhs.x + self.x * rhs.y,
         }
     }
+
+    #[inline]
+    #[must_use]
+    pub const fn yx(self) -> Self {
+        Self {
+            x: self.y,
+            y: self.x,
+        }
+    }
 }
 
 impl<T: Num> Add<Vec2<T>> for Vec2<T> {

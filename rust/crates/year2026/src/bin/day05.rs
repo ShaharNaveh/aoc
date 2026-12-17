@@ -90,16 +90,6 @@ impl From<String> for Microwave {
     }
 }
 
-/*
-impl From<usize> for Microwave {
-    fn from(value: usize) -> Self {
-        Self {
-            display: value.to_string(),
-        }
-    }
-}
-*/
-
 impl Deref for Microwave {
     type Target = String;
 
